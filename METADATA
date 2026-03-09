@@ -12,7 +12,7 @@ third_party {
   identifier {
     type: "Git"
     value: "https://github.com/square/moshi.git"
-    version: "f399b09aaa8a9fed94c56ff1115c8d229c153661"
+    version: "ee55c1079a403bccfb59bb34a7828d8c90c3568a"
     closest_version: "1.15.1"
     primary_source: true
   }
